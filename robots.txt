@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adalca.github.io/sitemap.xml
