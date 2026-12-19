@@ -1940,6 +1940,10 @@ h3 {
 	line-height: 1.38;
 }
 
+.profile-container .director-roles {
+	margin-top: 6px;
+}
+
 .profile-container .contact-line {
 	margin-top: 20px;
 	margin-bottom: 15px;
